@@ -1,0 +1,22 @@
+{
+  "name": "node",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Bubka-bob/node.git"
+  },
+  "author": "bubka-bob",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Bubka-bob/node/issues"
+  },
+  "homepage": "https://github.com/Bubka-bob/node#readme",
+  "dependencies": {
+    "@bubka-bob/ajs": "^1.0.0"
+  }
+}
